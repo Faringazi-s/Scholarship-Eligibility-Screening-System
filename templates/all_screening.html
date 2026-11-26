@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>All Students Screening</title>
+</head>
+<body>
+
+    <h2>Screening Results of All Students</h2>
+
+    <table border="1" cellpadding="10">
+
+        <tr>
+            <th>Student ID</th>
+            <th>Name</th>
+            <th>CGPA</th>
+            <th>Attendance</th>
+            <th>Eligibility Status</th>
+        </tr>
+
+        {% for r in results %}
+
+        <tr>
+            <td>{{ r.student.id }}</td>
+            <td>{{ r.student.name }}</td>
+            <td>{{ r.student.cgpa }}</td>
+            <td>{{ r.student.attendance }}%</td>
+            <td>{{ r.status }}</td>
+        </tr>
+
+        {% else %}
+
+        <tr>
+            <td colspan="5">No Students Found</td>
+        </tr>
+
+        {% endfor %}
+
+    </table>
+
+    <br>
+    <a href="/">Home</a>
+
+</body>
+</html>

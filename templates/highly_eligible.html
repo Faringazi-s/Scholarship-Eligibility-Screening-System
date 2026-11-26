@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Highly Eligible Students</title>
+</head>
+<body>
+
+    <h2>Highly Eligible Students</h2>
+
+    <table border="1" cellpadding="10">
+
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>CGPA</th>
+            <th>Attendance</th>
+            <th>Status</th>
+        </tr>
+
+        {% for s in students %}
+
+        <tr>
+            <td>{{ s.id }}</td>
+            <td>{{ s.name }}</td>
+            <td>{{ s.cgpa }}</td>
+            <td>{{ s.attendance }}%</td>
+            <td>Highly Eligible</td>
+        </tr>
+
+        {% else %}
+
+        <tr>
+            <td colspan="5">No Highly Eligible Students Found</td>
+        </tr>
+
+        {% endfor %}
+
+    </table>
+
+    <br>
+    <a href="/">Home</a>
+
+</body>
+</html>

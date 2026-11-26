@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Ranking</title>
+</head>
+<body>
+
+    <h2>Rank Eligible Students</h2>
+
+    <table border="1" cellpadding="10">
+
+        <tr>
+            <th>Rank</th>
+            <th>Student ID</th>
+            <th>Name</th>
+            <th>CGPA</th>
+            <th>Status</th>
+        </tr>
+
+        {% for s in students %}
+
+        <tr>
+            <td>{{ loop.index }}</td>
+            <td>{{ s.id }}</td>
+            <td>{{ s.name }}</td>
+            <td>{{ s.cgpa }}</td>
+            <td>
+                {% if s.cgpa >= 8.5 and s.attendance >= 85 %}
+                    Highly Eligible
+                {% else %}
+                    Eligible
+                {% endif %}
+            </td>
+        </tr>
+
+        {% else %}
+
+        <tr>
+            <td colspan="5">No Eligible Students Found</td>
+        </tr>
+
+        {% endfor %}
+
+    </table>
+
+    <br>
+    <a href="/">Home</a>
+
+</body>
+</html>

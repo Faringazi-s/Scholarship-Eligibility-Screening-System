@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>All Students</title>
+</head>
+<body>
+
+    <h2>All Student Records</h2>
+
+    <table border="1" cellpadding="10">
+
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Programme</th>
+            <th>Semester</th>
+            <th>CGPA</th>
+            <th>Attendance</th>
+            <th>Income</th>
+            <th>Backlogs</th>
+            <th>Category</th>
+            <th>Extracurricular Achievement</th>
+            <th>First Generation Learner</th>
+            <th>Disability Status</th>
+            <th>Enrollment</th>
+        </tr>
+
+        {% for s in students %}
+
+        <tr>
+            <td>{{ s.id }}</td>
+            <td>{{ s.name }}</td>
+            <td>{{ s.programme }}</td>
+            <td>{{ s.semester }}</td>
+            <td>{{ s.cgpa }}</td>
+            <td>{{ s.attendance }}%</td>
+            <td>₹{{ s.income }}</td>
+            <td>{{ s.backlogs }}</td>
+            <td>{{ s.category }}</td>
+            <td>{{ s.extracurricular }}</td>
+            <td>{{ s.first_generation }}</td>
+            <td>{{ s.disability }}</td>
+            <td>{{ s.enrollment }}</td>
+        </tr>
+
+        {% else %}
+
+        <tr>
+            <td colspan="13">No Students Found</td>
+        </tr>
+
+        {% endfor %}
+
+    </table>
+
+    <br>
+    <a href="/">Home</a>
+
+</body>
+</html>

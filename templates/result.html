@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Result</title>
+</head>
+<body>
+
+    
+
+    <h3>Student Details</h3>
+
+    Student ID: {{ student.id }} <br><br>
+    Student Name: {{ student.name }} <br><br>
+    Programme: {{ student.programme }} <br><br>
+    Semester: {{ student.semester }} <br><br>
+    CGPA: {{ student.cgpa }} <br><br>
+    Attendance: {{ student.attendance }}% <br><br>
+    Family Income: ₹{{ student.income }} <br><br>
+    Backlogs: {{ student.backlogs }} <br><br>
+    Category: {{ student.category }} <br><br>
+    Extracurricular Achievement: {{ student.extracurricular }} <br><br>
+    First Generation Learner: {{ student.first_generation }} <br><br>
+    Disability Status: {{ student.disability }} <br><br>
+    Enrollment Status: {{ student.enrollment }} <br><br>
+
+    <h3>Scholarship Status: {{ status }}</h3>
+
+    <br>
+
+    <a href="/add">Add Another Student</a>
+
+    <br><br>
+
+    <a href="/student">View All Students</a>
+
+    <br><br>
+
+    <a href="/">Home</a>
+
+</body>
+</html>
